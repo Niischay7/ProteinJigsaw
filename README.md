@@ -1,8 +1,10 @@
-# Peptide Classification with Protein Language Models and Overlap-Graph Stacking
+# ProteinJigsaw
+
+### Peptide Classification with Protein Language Models and Overlap-Graph Stacking
 
 Binary classification of **17-residue peptides**, scored by ROC-AUC. The solution combines pretrained **protein language models** (ESM-2, Ankh, ProtT5), fine-tuned ESM-2, **segment models over reconstructed proteins**, and a bagged **gradient-boosted stacker**.
 
-> Course project: Machine Learning (MLBA) Kaggle competition 2026, Group 14. Earlier exploratory work on the same task is in [peptide-classification-baselines](https://github.com/Niischay7/peptide-classification-baselines).
+> Course project: Machine Learning (MLBA) Kaggle competition 2026, Group 14. Earlier exploratory work on the same task is in [PeptideLab](https://github.com/Niischay7/PeptideLab).
 
 | | ROC-AUC |
 |---|---|
