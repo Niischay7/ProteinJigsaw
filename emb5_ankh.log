@@ -1,0 +1,13 @@
+vocab ids {'A': 3, 'C': 22, 'D': 10, 'E': 9, 'F': 15, 'G': 5, 'H': 20, 'I': 12, 'K': 14, 'L': 4, 'M': 19, 'N': 17, 'P': 13, 'Q': 16, 'R': 8, 'S': 7, 'T': 11, 'V': 6, 'W': 21, 'Y': 18}
+Loading weights:   0%|          | 0/436 [00:00<?, ?it/s]Loading weights: 100%|██████████| 436/436 [00:00<00:00, 30140.04it/s]
+[transformers] [1mT5EncoderModel LOAD REPORT[0m from: ElnaggarLab/ankh-base
+Key            | Status     |  | 
+---------------+------------+--+-
+lm_head.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+ankh layers 48 [12, 19, 26, 34, 41, 48] [12, 26, 48]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+train (25528, 12, 768) (25528, 17, 3, 768)
+test (6608, 12, 768) (6608, 17, 3, 768)

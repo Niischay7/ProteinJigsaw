@@ -1,0 +1,7 @@
+fold 0 0.7584 60s
+fold 1 0.7834 114s
+fold 2 0.7485 167s
+fold 3 0.818 217s
+fold 4 0.7912 269s
+CV AUC 0.7793
+saved
